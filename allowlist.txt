@@ -1,0 +1,22 @@
+# What the kids can watch in the YouTube app on their laptops.
+# Both laptops read this file. A change here reaches them within about 20 minutes.
+#
+# Lines starting with # are comments. Anything after # on a line is a comment.
+# A [Heading] line starts a topic. Entries before any heading go under "Other".
+#
+# One source per line, any of these forms:
+#   @handle                                      a whole channel
+#   https://www.youtube.com/@handle              a whole channel
+#   https://www.youtube.com/playlist?list=ID     one playlist (every video in it)
+#   list:ID                                      one playlist
+#   https://www.youtube.com/watch?v=ID           one video
+#   https://youtu.be/ID                          one video
+#   video:ID                                     one video
+#
+# Lines the app can't read are skipped; the rest still work.
+
+[DaVinci Resolve]
+
+[FL Studio]
+
+[Godot]
