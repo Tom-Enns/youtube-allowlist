@@ -7,6 +7,7 @@
 # One source per line, any of these forms:
 #   @handle                                      a whole channel
 #   https://www.youtube.com/@handle              a whole channel
+#   https://www.youtube.com/user/name            a whole channel
 #   https://www.youtube.com/playlist?list=ID     one playlist (every video in it)
 #   list:ID                                      one playlist
 #   https://www.youtube.com/watch?v=ID           one video
@@ -16,7 +17,17 @@
 # Lines the app can't read are skipped; the rest still work.
 
 [DaVinci Resolve]
+@CaseyFaris
+@MrAlexTech
 
 [FL Studio]
+@InTheMix
+https://www.youtube.com/user/imageline   # Image-Line, the makers of FL Studio
 
 [Godot]
+@Brackeys
+@KidsCanCode
+@GDQuest
+@uheartbeast
+@ClearCode
+@Godotengineofficial
